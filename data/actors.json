@@ -4,7 +4,7 @@
     "type": "project",
     "name": "Projet MRS6 (Bouc-Bel-Air)",
     "short_name": "Data Center MRS6",
-    "description": "Projet de data center de 26 000 m² porté par Digital Realty sur l’ancienne ZAC Decathlon.",
+    "description": "MRS6 : reconversion de l'ancien entrepôt Décathlon à Bouc-Bel-Air ; 20 000 m² IT et 50 MW IT annoncés, périmètres des surfaces et puissances de presse distincts. Livraison prévue en 2028.",
     "roles": [
       {
         "label": "Projet central"
@@ -13,14 +13,14 @@
     "categories": [
       "project"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0001",
     "type": "organization",
     "name": "Digital Realty",
     "short_name": "Digital Realty",
-    "description": "Multinationale américaine",
+    "description": "Porteur de MRS6, environ 700 M€ d'investissement annoncé. Le mécénat scolaire de 150 000 € et les aides associatives annoncées font l'objet d'une controverse en novembre 2026 ; montant total et absence de contrepartie à vérifier. Aucune illégalité établie.",
     "roles": [
       {
         "label": "Multinationale américaine"
@@ -29,14 +29,14 @@
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0002",
     "type": "person",
     "name": "Fabrice Coquio",
     "short_name": "Fabrice Coquio",
-    "description": "Directeur France de Digital Realty",
+    "description": "Président France de Digital Realty, présente le projet et les réserves techniques lors de la rencontre BBAE du 15 novembre 2024 ; aucune déclaration personnelle nouvelle sur le mécénat dans le corpus.",
     "roles": [
       {
         "label": "Directeur France de Digital Realty"
@@ -45,14 +45,14 @@
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0003",
     "type": "organization",
     "name": "Mairie Bouc-Bel-Air",
     "short_name": "Mairie Bouc-Bel-Air",
-    "description": "Institution locale (Maire: Mathieu Piétri)",
+    "description": "La mairie, initialement opposée en février 2025, rend un avis favorable assorti de réserves en novembre. Elle défend le mécénat destiné aux écoles et associations et dément qu'il ait conditionné le permis. Avis favorable réglementaire, non adhésion sans réserve.",
     "roles": [
       {
         "label": "Institution locale (Maire: Mathieu Piétri)"
@@ -61,14 +61,14 @@
     "categories": [
       "elus-fav"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0004",
     "type": "organization",
     "name": "RTE",
     "short_name": "RTE",
-    "description": "Gestionnaire du réseau de transport d'électricité",
+    "description": "RTE est chargé du raccordement prévu en double liaison souterraine 225 kV. La projection de doublement de consommation citée par la presse concerne la région marseillaise ; aucune alerte spécifique à MRS6 ni position de principe sur le centre ne sont établies.",
     "roles": [
       {
         "label": "Gestionnaire du réseau de transport d'électricité"
@@ -77,14 +77,14 @@
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0005",
     "type": "organization",
     "name": "Le Nuage était sous nos pieds",
     "short_name": "Le Nuage était sous nos pieds",
-    "description": "Association",
+    "description": "Collectif critique de MRS6 et des infrastructures numériques, mobilisé lors de l'enquête de 2025. En novembre 2026, critique le mécénat comme instrument d'influence et les risques des centres de données.",
     "roles": [
       {
         "label": "Association"
@@ -93,14 +93,14 @@
     "categories": [
       "orgs"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0006",
     "type": "organization",
     "name": "FNE13",
     "short_name": "FNE13",
-    "description": "Fédération environnementale",
+    "description": "FNE13 est citée dans la mobilisation contre MRS6 par Le Nuage était sous nos pieds en novembre 2025. Pas de prise de position nouvelle dans les deux articles de novembre 2026.",
     "roles": [
       {
         "label": "Fédération environnementale"
@@ -109,14 +109,14 @@
     "categories": [
       "orgs"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0007",
     "type": "organization",
     "name": "Bouc-Bel-Air Environnement (BBAE)",
     "short_name": "Bouc-Bel-Air Environnement (BBAE)",
-    "description": "Association locale",
+    "description": "BBAE a participé à une rencontre technique avec Digital Realty en novembre 2024 et exprimé des réserves sur les nuisances et risques. Aucune nouvelle position dans les deux articles ; le soutien formel et le conflit avec FNE13 restent à documenter.",
     "roles": [
       {
         "label": "Association locale"
@@ -125,14 +125,14 @@
     "categories": [
       "orgs"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0008",
     "type": "person",
     "name": "Hervé Plisson",
     "short_name": "Hervé Plisson",
-    "description": "Riverain opposant",
+    "description": "Ancien élu d'opposition et candidat municipal en 2026, Hervé Plisson conteste MRS6, notamment ses besoins électriques, chaleur, fluides frigorigènes, risques incendie et le mécénat. Il souhaite organiser un débat contradictoire, sans date ni tenue confirmées.",
     "roles": [
       {
         "label": "Riverain opposant"
@@ -141,7 +141,7 @@
     "categories": [
       "opposants"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0009",
@@ -180,7 +180,7 @@
     "type": "person",
     "name": "Sébastien Barles",
     "short_name": "Sébastien Barles",
-    "description": "Élu métropolitain",
+    "description": "Ancien adjoint marseillais à la transition écologique, Sébastien Barles critique les mécénats de Digital Realty, l'usage des anciens entrepôts et les conflits d'usage ; défend un moratoire sur les data centers. Ses accusations demeurent des opinions attribuées.",
     "roles": [
       {
         "label": "Élu métropolitain"
@@ -189,6 +189,90 @@
     "categories": [
       "opposants"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_bouc_mathieu_pietri",
+    "type": "person",
+    "name": "Mathieu Pietri",
+    "short_name": "Mathieu Pietri",
+    "description": "Maire de Bouc-Bel-Air depuis juillet 2025 selon France 3, réélu en mars 2026. Rend un avis favorable avec réserves, sollicite des aides pour les écoles et associations le 17 novembre 2025 ; l'entourage dément toute contrepartie au permis.",
+    "roles": [],
+    "categories": [
+      "elus-fav"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_bouc_richard_mallie",
+    "type": "person",
+    "name": "Richard Mallié",
+    "short_name": "Richard Mallié",
+    "description": "Ancien maire de Bouc-Bel-Air, opposé au projet avant son remplacement en juillet 2025 selon France 3. Date individuelle précise de prise de position non établie.",
+    "roles": [],
+    "categories": [
+      "elus-opp"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_bouc_anti",
+    "type": "person",
+    "name": "Anti (membre du Nuage)",
+    "short_name": "Anti (membre du Nuage)",
+    "description": "Membre du collectif Le Nuage était sous nos pieds cité sous le seul nom Anti ; critique la stratégie de mécénat et les rapports de pouvoir autour des data centers. Aucun rapprochement nominatif avec un autre acteur établi.",
+    "roles": [],
+    "categories": [
+      "opposants"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_bouc_mirabelle_lamoureux",
+    "type": "person",
+    "name": "Mirabelle Lamoureux",
+    "short_name": "Mirabelle Lamoureux",
+    "description": "Élue marseillaise chargée de l'économie numérique et de l'innovation, souligne les limites juridiques de l'action municipale et demande davantage de garanties environnementales ; aucune position propre au MRS6 établie.",
+    "roles": [],
+    "categories": [
+      "elus-fav"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_bouc_commissaire",
+    "type": "person",
+    "name": "Commissaire-enquêteur MRS6",
+    "short_name": "Commissaire-enquêteur MRS6",
+    "description": "L'enquête rapporte une recommandation de comité citoyen de contrôle et de suivi ; l'avis favorable est rapporté par Hervé Plisson dans France 3. Texte intégral de l'avis à vérifier.",
+    "roles": [],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_bouc_autorite_env",
+    "type": "organization",
+    "name": "Autorité environnementale (IGEDD)",
+    "short_name": "Autorité environnementale (IGEDD)",
+    "description": "Avis du 12 juin 2025 sur MRS6 ; les estimations d'émissions et de fuites reprises par la presse soulignent des enjeux d'évaluation. Un avis environnemental n'est pas une prise de position politique pour ou contre le projet.",
+    "roles": [],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_bouc_prefecture",
+    "type": "organization",
+    "name": "Préfecture des Bouches-du-Rhône",
+    "short_name": "Préfecture des Bouches-du-Rhône",
+    "description": "Ouvre l'enquête publique par arrêté du 10 septembre 2025, puis autorise l'exploitation le 12 février 2026. Autorisation administrative distincte de l'adhésion au projet ou de la mise en service.",
+    "roles": [],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07"
   }
 ]

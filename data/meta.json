@@ -1,42 +1,102 @@
 {
   "id": "project_mrs6",
   "title": "Cartographie interactive — Projet MRS6 (Bouc-Bel-Air)",
-  "subtitle": "Projet d’implantation d’un data center de 26 000 m² porté par Digital Realty, avec enjeux écologiques, nuisances locales et raccordement électrique.",
-  "last_updated": "2026-11-08",
-  "data_notice": "Mise à jour des onglets Chronologie et Évolution au 8 novembre 2026 à partir d'actes officiels et de prises de position datées. Les 11 fiches acteurs et leurs positions historiques demeurent inchangées ; leurs preuves initiales sans URL ne sont pas qualifiées par cette extension. Les événements et repères des deux nouveaux onglets disposent de sources URL distinctes ; l'avis municipal a évolué entre février et novembre 2025.",
+  "subtitle": "MRS6 — reconversion de l'ancien entrepôt Décathlon par Digital Realty : 50 MW IT annoncés, raccordement et controverses territoriales.",
+  "last_updated": "2026-12-07",
+  "data_notice": "Mise à jour au 7 décembre 2026 sur deux ressources Excel, dont une reprise de l'autre et de Reporterre. Controverse du mécénat : déclarations attribuées, démenti municipal et divergences de montants/dates conservés. Les sources de presse n'ont pas été rouvertes indépendamment. Les preuves historiques non qualifiées restent signalées. Avis municipal, permis, autorisation ICPE et mise en service sont distincts.",
   "griefs": [
     {
       "title": "⚡ Conflits d’usage électrique",
-      "text": "Le raccordement très haute tension soulève des interrogations sur la disponibilité de la puissance et les conflits d’usage locaux."
+      "text": "Les opposants interrogent les besoins électriques et les conflits d'usage. La projection de RTE citée par la presse concerne Marseille et sa région, non une alerte spécifique à MRS6.",
+      "id": "grief_001",
+      "evidence_ids": [
+        "evidence_bouc_20261207_rte",
+        "evidence_bouc_20261207_plisson"
+      ]
     },
     {
       "title": "🌿 Empreinte environnementale",
-      "text": "Les opposants interrogent la consommation énergétique, l’artificialisation et les effets environnementaux du data center."
+      "text": "Les opposants interrogent la consommation énergétique, l’artificialisation et les effets environnementaux du data center.",
+      "id": "grief_002",
+      "evidence_ids": [
+        "evidence_0006"
+      ],
+      "evidence_note": "Le corpus documente une opposition générale et énergétique ; les effets précis sur l’artificialisation restent à documenter."
     },
     {
       "title": "🏘️ Nuisances locales",
-      "text": "Les préoccupations portent sur la proximité du site, les nuisances et l’intégration territoriale."
+      "text": "Les préoccupations portent sur la proximité du site, les nuisances et l’intégration territoriale.",
+      "id": "grief_003",
+      "evidence_ids": [
+        "evidence_0008"
+      ]
     },
     {
       "title": "⏸️ Demande de moratoire",
-      "text": "Le collectif Le Nuage était sous nos pieds demande un moratoire et une meilleure matérialisation publique des infrastructures numériques."
+      "text": "Le collectif Le Nuage était sous nos pieds demande un moratoire et une meilleure matérialisation publique des infrastructures numériques.",
+      "id": "grief_004",
+      "evidence_ids": [
+        "evidence_0005"
+      ]
     },
     {
       "title": "🤝 Avis favorable avec réserves",
-      "text": "Bouc-Bel-Air Environnement adopte une position intermédiaire et demande des garanties sans rejeter totalement le projet."
+      "text": "BBAE a formulé des réserves techniques en novembre 2024 ; une position de soutien formelle n'est pas établie dans les nouveaux articles.",
+      "id": "grief_005",
+      "evidence_ids": [
+        "evidence_bouc_20261108_001"
+      ]
+    },
+    {
+      "id": "griefs_bouc_20261207_mecenat",
+      "title": "Mécénat, acceptabilité et indépendance de la décision",
+      "text": "Le mécénat scolaire et associatif suscite une controverse sur l'influence du porteur. L'entourage municipal dément que les aides aient conditionné le permis. Les critiques de Plisson, Barles et du Nuage sont attribuées ; aucune contrepartie illégale ni irrégularité fiscale établie.",
+      "evidence_ids": [
+        "evidence_bouc_20261207_mecenat",
+        "evidence_bouc_20261207_montants",
+        "evidence_bouc_20261207_barles",
+        "evidence_bouc_20261207_plisson",
+        "evidence_bouc_20261207_anti"
+      ]
+    },
+    {
+      "id": "griefs_bouc_20261207_chaleur",
+      "title": "Chaleur, fluides frigorigènes et incendie",
+      "text": "Hervé Plisson interroge les risques de chaleur, de fuites et d'incendie. L'avis environnemental est cité pour des estimations de CO2 et de microfuites ; ne pas présenter ces risques comme des sinistres constatés.",
+      "evidence_ids": [
+        "evidence_bouc_20261207_plisson",
+        "evidence_bouc_20261207_ae"
+      ]
+    },
+    {
+      "id": "griefs_bouc_20261207_gouvernance",
+      "title": "Suivi citoyen et capacité d'encadrement",
+      "text": "La presse rapporte la recommandation d'un comité citoyen par le commissaire-enquêteur et le souhait de débat contradictoire d'Hervé Plisson. La mise en place de ces dispositifs n'est pas confirmée.",
+      "evidence_ids": [
+        "evidence_bouc_20261207_commissaire",
+        "evidence_bouc_20261207_plisson",
+        "evidence_bouc_20261207_lamoureux"
+      ]
     }
   ],
   "vigilance": [
-    "Conflits d’usage électrique : RTE signale des risques liés à l’alimentation très haute tension du site.",
-    "Fracture associative : divergence entre BBAE, favorable avec réserves, et FNE13, opposée au projet.",
-    "Éco-conception : les engagements défendus par Digital Realty doivent être rattachés à des indicateurs et preuves vérifiables.",
-    "Permis sous conditions : les réserves et conditions portées par la mairie doivent être suivies dans le temps.",
-    "Faible corpus : les données fournies recensent 11 acteurs et 12 liens structurés ; de nouvelles sources pourront enrichir le référentiel."
+    "Distinguer besoins du MRS6 et prévisions régionales de consommation électrique. Aucune alerte spécifique au site établie dans les deux ressources.",
+    "Les anciens éléments décrivent une divergence entre BBAE et FNE13 ; aucune nouvelle preuve de conflit direct dans les deux articles. BBAE exprime des réserves techniques, FNE13 est citée dans une mobilisation critique.",
+    "les engagements défendus par Digital Realty doivent être rattachés à des indicateurs et preuves vérifiables.",
+    "Suivre les réserves exprimées et vérifier l'arrêté original de permis : presse évoquant l'automne 2025 contre registre privé du 22 janvier 2026.",
+    "Deux ressources nouvelles, dont Prendre Parti reproduit France 3 et Reporterre ; pas deux confirmations indépendantes. Les preuves historiques dépourvues d'URL sont conservées et ne deviennent pas qualifiées par simple rattachement d'une nouvelle source.",
+    "Ne pas confondre 50 MW IT annoncés par Digital Realty, des capacités électriques de raccordement ou d'anciens chiffrages de puissance cités dans la presse. L'autorisation d'exploiter et la fin d'une consultation ne démontrent pas une mise en service.",
+    "150 000 € écoles dans les deux articles ; 20 000 € d'associations dans l'un, deux enveloppes de 20 000 € dans l'autre. Vérifier la délibération du 5 octobre, conventions, calendrier des paiements et éventuelle déduction fiscale. Aucun montant de réduction d'impôt effective établi.",
+    "La presse interroge le caractère désintéressé des aides, la municipalité dément toute condition au permis. Les articles divergent sur le traitement fiscal ; ne pas déduire une réduction obtenue ni une décision de contrôle.",
+    "L'avis environnemental est cité pour 67 à 14 700 t CO2/an selon le carburant et 630 kg/an de microfuites de fluide ; pas de mesures d'exploitation. Vérifier l'avis original, ses hypothèses et le suivi ICPE.",
+    "Comité de suivi recommandé selon l'enquête et soirée souhaitée par Plisson ; date et réalisation non établies.",
+    "Les aides au fort Saint-Nicolas, au parc des Calanques et au Mucem sont des éléments de contexte régional, non des versements au titre de MRS6."
   ],
   "source_descriptions": [
     "Corpus fourni : Cartes d’acteurs - BBL.txt, positions, arguments et niveaux de certitude.",
     "Corpus fourni : Nuage BBL.txt, acteurs et relations directes.",
-    "Sources externes détaillées : à qualifier et à ajouter dans data/sources.json."
+    "Sources externes détaillées : à qualifier et à ajouter dans data/sources.json.",
+    "Deux ressources du 7 décembre 2026 : Prendre Parti (reprise Reporterre et France 3), France 3 (texte reproduit). Les deux ne constituent pas une corroboration indépendante."
   ],
-  "evolution_note": "8 acteurs datés, 3 sans preuve nominative datée ; ce graphique n'est pas une histoire exhaustive des prises de position."
+  "evolution_note": "15 acteurs datés, 3 à qualifier ; premières apparitions documentaires, non historique exhaustif des positions."
 }

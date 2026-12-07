@@ -4,13 +4,18 @@
     "source_id": "actor_0001",
     "target_id": "project_mrs6",
     "type": "leads",
-    "summary": "Porte le projet — relation issue du nuage fourni.",
+    "summary": "Porteur de MRS6, environ 700 M€ d'investissement annoncé. Le mécénat scolaire de 150 000 € et les aides associatives annoncées font l'objet d'une controverse en novembre 2026 ; montant total et absence de contrepartie à vérifier. Aucune illégalité établie.",
     "certainty": "high",
     "status": "reported",
-    "evidence_ids": [],
+    "evidence_ids": [
+      "evidence_bouc_20261207_mecenat",
+      "evidence_bouc_20261207_montants",
+      "evidence_bouc_20261207_calendrier",
+      "evidence_bouc_20261108_020"
+    ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_0002",
@@ -30,39 +35,54 @@
     "source_id": "actor_0003",
     "target_id": "project_mrs6",
     "type": "supports_with_conditions",
-    "summary": "Avis favorable sous conditions — relation issue du nuage fourni.",
+    "summary": "La mairie, initialement opposée en février 2025, rend un avis favorable assorti de réserves en novembre. Elle défend le mécénat destiné aux écoles et associations et dément qu'il ait conditionné le permis. Avis favorable réglementaire, non adhésion sans réserve.",
     "certainty": "high",
     "status": "reported",
-    "evidence_ids": [],
+    "evidence_ids": [
+      "evidence_bouc_20261207_maire",
+      "evidence_bouc_20261207_succession",
+      "evidence_bouc_20261207_mecenat",
+      "evidence_bouc_20261207_montants",
+      "evidence_bouc_20261108_003",
+      "evidence_bouc_20261108_009"
+    ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_0004",
     "source_id": "actor_0004",
     "target_id": "project_mrs6",
     "type": "connects",
-    "summary": "Raccorde électriquement — relation issue du nuage fourni.",
+    "summary": "RTE est chargé du raccordement prévu en double liaison souterraine 225 kV. La projection de doublement de consommation citée par la presse concerne la région marseillaise ; aucune alerte spécifique à MRS6 ni position de principe sur le centre ne sont établies.",
     "certainty": "high",
     "status": "reported",
-    "evidence_ids": [],
+    "evidence_ids": [
+      "evidence_bouc_20261207_rte",
+      "evidence_bouc_20261108_013",
+      "evidence_bouc_20261108_021"
+    ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_0005",
     "source_id": "actor_0005",
     "target_id": "project_mrs6",
     "type": "opposes",
-    "summary": "S'oppose (Moratoire) — relation issue du nuage fourni.",
+    "summary": "Collectif critique de MRS6 et des infrastructures numériques, mobilisé lors de l'enquête de 2025. En novembre 2026, critique le mécénat comme instrument d'influence et les risques des centres de données.",
     "certainty": "high",
     "status": "reported",
-    "evidence_ids": [],
+    "evidence_ids": [
+      "evidence_bouc_20261207_anti",
+      "evidence_bouc_20261207_marseille",
+      "evidence_bouc_20261108_008"
+    ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_0006",
@@ -82,13 +102,15 @@
     "source_id": "actor_0006",
     "target_id": "project_mrs6",
     "type": "opposes",
-    "summary": "S'oppose — relation issue du nuage fourni.",
+    "summary": "FNE13 est citée dans la mobilisation contre MRS6 par Le Nuage était sous nos pieds en novembre 2025. Pas de prise de position nouvelle dans les deux articles de novembre 2026.",
     "certainty": "high",
     "status": "reported",
-    "evidence_ids": [],
+    "evidence_ids": [
+      "evidence_bouc_20261108_008"
+    ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_0008",
@@ -107,14 +129,16 @@
     "id": "relation_0009",
     "source_id": "actor_0007",
     "target_id": "project_mrs6",
-    "type": "supports_with_reservations",
-    "summary": "Avis favorable avec réserves — relation issue du nuage fourni.",
+    "type": "position_on",
+    "summary": "BBAE a participé à une rencontre technique avec Digital Realty en novembre 2024 et exprimé des réserves sur les nuisances et risques. Aucune nouvelle position dans les deux articles ; le soutien formel et le conflit avec FNE13 restent à documenter.",
     "certainty": "high",
     "status": "reported",
-    "evidence_ids": [],
+    "evidence_ids": [
+      "evidence_bouc_20261108_001"
+    ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_0010",
@@ -134,146 +158,172 @@
     "source_id": "actor_0008",
     "target_id": "project_mrs6",
     "type": "opposes",
-    "summary": "S'oppose (Nuisances locales) — relation issue du nuage fourni.",
+    "summary": "Ancien élu d'opposition et candidat municipal en 2026, Hervé Plisson conteste MRS6, notamment ses besoins électriques, chaleur, fluides frigorigènes, risques incendie et le mécénat. Il souhaite organiser un débat contradictoire, sans date ni tenue confirmées.",
     "certainty": "high",
     "status": "reported",
-    "evidence_ids": [],
+    "evidence_ids": [
+      "evidence_bouc_20261207_plisson",
+      "evidence_bouc_20261108_012"
+    ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_0012",
     "source_id": "actor_0011",
     "target_id": "project_mrs6",
     "type": "opposes",
-    "summary": "S'oppose politiquement — relation issue du nuage fourni.",
+    "summary": "Ancien adjoint marseillais à la transition écologique, Sébastien Barles critique les mécénats de Digital Realty, l'usage des anciens entrepôts et les conflits d'usage ; défend un moratoire sur les data centers. Ses accusations demeurent des opinions attribuées.",
     "certainty": "high",
     "status": "reported",
-    "evidence_ids": [],
+    "evidence_ids": [
+      "evidence_bouc_20261207_barles"
+    ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_position_claim_0001",
     "source_id": "actor_0001",
     "target_id": "project_mrs6",
     "type": "supports",
-    "summary": "Porteuse du projet avec 700 millions d'euros d'investissement.",
+    "summary": "Porteur de MRS6, environ 700 M€ d'investissement annoncé. Le mécénat scolaire de 150 000 € et les aides associatives annoncées font l'objet d'une controverse en novembre 2026 ; montant total et absence de contrepartie à vérifier. Aucune illégalité établie.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
+      "evidence_bouc_20261207_mecenat",
+      "evidence_bouc_20261207_montants",
+      "evidence_bouc_20261207_calendrier",
+      "evidence_bouc_20261108_020",
       "evidence_0001"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_position_claim_0002",
     "source_id": "actor_0002",
     "target_id": "project_mrs6",
     "type": "supports",
-    "summary": "Défend l'éco-conception.",
+    "summary": "Président France de Digital Realty, présente le projet et les réserves techniques lors de la rencontre BBAE du 15 novembre 2024 ; aucune déclaration personnelle nouvelle sur le mécénat dans le corpus.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
+      "evidence_bouc_20261108_001",
       "evidence_0002"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_position_claim_0003",
     "source_id": "actor_0003",
     "target_id": "project_mrs6",
-    "type": "supports",
-    "summary": "Avis favorable au permis de construire.",
+    "type": "position_on",
+    "summary": "La mairie, initialement opposée en février 2025, rend un avis favorable assorti de réserves en novembre. Elle défend le mécénat destiné aux écoles et associations et dément qu'il ait conditionné le permis. Avis favorable réglementaire, non adhésion sans réserve.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
+      "evidence_bouc_20261207_maire",
+      "evidence_bouc_20261207_succession",
+      "evidence_bouc_20261207_mecenat",
+      "evidence_bouc_20261207_montants",
+      "evidence_bouc_20261108_003",
+      "evidence_bouc_20261108_009",
       "evidence_0003"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_position_claim_0004",
     "source_id": "actor_0004",
     "target_id": "project_mrs6",
-    "type": "position_on",
-    "summary": "En charge du raccordement THT et alerte sur les conflits d'usage.",
+    "type": "related_to",
+    "summary": "RTE est chargé du raccordement prévu en double liaison souterraine 225 kV. La projection de doublement de consommation citée par la presse concerne la région marseillaise ; aucune alerte spécifique à MRS6 ni position de principe sur le centre ne sont établies.",
     "certainty": "medium",
     "status": "reported",
     "evidence_ids": [
+      "evidence_bouc_20261207_rte",
+      "evidence_bouc_20261108_013",
+      "evidence_bouc_20261108_021",
       "evidence_0004"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_position_claim_0005",
     "source_id": "actor_0005",
     "target_id": "project_mrs6",
     "type": "opposes",
-    "summary": "Milite pour la matérialisation des infrastructures et un moratoire.",
+    "summary": "Collectif critique de MRS6 et des infrastructures numériques, mobilisé lors de l'enquête de 2025. En novembre 2026, critique le mécénat comme instrument d'influence et les risques des centres de données.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
+      "evidence_bouc_20261207_anti",
+      "evidence_bouc_20261207_marseille",
+      "evidence_bouc_20261108_008",
       "evidence_0005"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_position_claim_0006",
     "source_id": "actor_0006",
     "target_id": "project_mrs6",
     "type": "opposes",
-    "summary": "S'oppose aux ogres énergétiques et réclame un observatoire.",
+    "summary": "FNE13 est citée dans la mobilisation contre MRS6 par Le Nuage était sous nos pieds en novembre 2025. Pas de prise de position nouvelle dans les deux articles de novembre 2026.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
+      "evidence_bouc_20261108_008",
       "evidence_0006"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_position_claim_0007",
     "source_id": "actor_0007",
     "target_id": "project_mrs6",
     "type": "position_on",
-    "summary": "Favorable avec réserves, en conflit avec la ligne FNE13.",
+    "summary": "BBAE a participé à une rencontre technique avec Digital Realty en novembre 2024 et exprimé des réserves sur les nuisances et risques. Aucune nouvelle position dans les deux articles ; le soutien formel et le conflit avec FNE13 restent à documenter.",
     "certainty": "medium",
     "status": "reported",
     "evidence_ids": [
+      "evidence_bouc_20261108_001",
       "evidence_0007"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_position_claim_0008",
     "source_id": "actor_0008",
     "target_id": "project_mrs6",
     "type": "opposes",
-    "summary": "Tête de liste Bouc-Bel-Air pour tous.",
+    "summary": "Ancien élu d'opposition et candidat municipal en 2026, Hervé Plisson conteste MRS6, notamment ses besoins électriques, chaleur, fluides frigorigènes, risques incendie et le mécénat. Il souhaite organiser un débat contradictoire, sans date ni tenue confirmées.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
+      "evidence_bouc_20261207_plisson",
+      "evidence_bouc_20261108_012",
       "evidence_0008"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_position_claim_0009",
@@ -310,14 +360,171 @@
     "source_id": "actor_0011",
     "target_id": "project_mrs6",
     "type": "opposes",
-    "summary": "Opposé au projet de data center.",
+    "summary": "Ancien adjoint marseillais à la transition écologique, Sébastien Barles critique les mécénats de Digital Realty, l'usage des anciens entrepôts et les conflits d'usage ; défend un moratoire sur les data centers. Ses accusations demeurent des opinions attribuées.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
+      "evidence_bouc_20261207_barles",
       "evidence_0011"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "relation_actor_bouc_mathieu_pietri",
+    "source_id": "actor_bouc_mathieu_pietri",
+    "target_id": "project_mrs6",
+    "type": "supports_with_conditions",
+    "summary": "Maire de Bouc-Bel-Air depuis juillet 2025 selon France 3, réélu en mars 2026. Rend un avis favorable avec réserves, sollicite des aides pour les écoles et associations le 17 novembre 2025 ; l'entourage dément toute contrepartie au permis.",
+    "certainty": "high",
+    "status": "reported",
+    "evidence_ids": [
+      "evidence_bouc_20261207_maire",
+      "evidence_bouc_20261207_succession",
+      "evidence_bouc_20261207_mecenat",
+      "evidence_bouc_20261207_montants"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "relation_actor_bouc_richard_mallie",
+    "source_id": "actor_bouc_richard_mallie",
+    "target_id": "project_mrs6",
+    "type": "opposes",
+    "summary": "Ancien maire de Bouc-Bel-Air, opposé au projet avant son remplacement en juillet 2025 selon France 3. Date individuelle précise de prise de position non établie.",
+    "certainty": "medium",
+    "status": "reported",
+    "evidence_ids": [
+      "evidence_bouc_20261207_succession"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "relation_actor_bouc_anti",
+    "source_id": "actor_bouc_anti",
+    "target_id": "project_mrs6",
+    "type": "opposes",
+    "summary": "Membre du collectif Le Nuage était sous nos pieds cité sous le seul nom Anti ; critique la stratégie de mécénat et les rapports de pouvoir autour des data centers. Aucun rapprochement nominatif avec un autre acteur établi.",
+    "certainty": "high",
+    "status": "reported",
+    "evidence_ids": [
+      "evidence_bouc_20261207_anti"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "relation_actor_bouc_mirabelle_lamoureux",
+    "source_id": "actor_bouc_mirabelle_lamoureux",
+    "target_id": "project_mrs6",
+    "type": "related_to",
+    "summary": "Élue marseillaise chargée de l'économie numérique et de l'innovation, souligne les limites juridiques de l'action municipale et demande davantage de garanties environnementales ; aucune position propre au MRS6 établie.",
+    "certainty": "high",
+    "status": "reported",
+    "evidence_ids": [
+      "evidence_bouc_20261207_lamoureux"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "relation_actor_bouc_commissaire",
+    "source_id": "actor_bouc_commissaire",
+    "target_id": "project_mrs6",
+    "type": "related_to",
+    "summary": "L'enquête rapporte une recommandation de comité citoyen de contrôle et de suivi ; l'avis favorable est rapporté par Hervé Plisson dans France 3. Texte intégral de l'avis à vérifier.",
+    "certainty": "medium",
+    "status": "reported",
+    "evidence_ids": [
+      "evidence_bouc_20261207_commissaire"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "relation_actor_bouc_autorite_env",
+    "source_id": "actor_bouc_autorite_env",
+    "target_id": "project_mrs6",
+    "type": "related_to",
+    "summary": "Avis du 12 juin 2025 sur MRS6 ; les estimations d'émissions et de fuites reprises par la presse soulignent des enjeux d'évaluation. Un avis environnemental n'est pas une prise de position politique pour ou contre le projet.",
+    "certainty": "high",
+    "status": "reported",
+    "evidence_ids": [
+      "evidence_bouc_20261108_005",
+      "evidence_bouc_20261207_ae"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "relation_actor_bouc_prefecture",
+    "source_id": "actor_bouc_prefecture",
+    "target_id": "project_mrs6",
+    "type": "related_to",
+    "summary": "Ouvre l'enquête publique par arrêté du 10 septembre 2025, puis autorise l'exploitation le 12 février 2026. Autorisation administrative distincte de l'adhésion au projet ou de la mise en service.",
+    "certainty": "high",
+    "status": "reported",
+    "evidence_ids": [
+      "evidence_bouc_20261108_006",
+      "evidence_bouc_20261108_011"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "relation_bouc_20261207_maire",
+    "source_id": "actor_bouc_mathieu_pietri",
+    "target_id": "actor_0003",
+    "type": "represents",
+    "summary": "Maire en exercice, selon France 3.",
+    "certainty": "high",
+    "status": "reported",
+    "evidence_ids": [
+      "evidence_bouc_20261207_succession"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "relation_bouc_20261207_anti",
+    "source_id": "actor_bouc_anti",
+    "target_id": "actor_0005",
+    "type": "represents",
+    "summary": "Membre du collectif selon le reportage reproduit ; ne pas assimiler à Antoine Devillet.",
+    "certainty": "high",
+    "status": "reported",
+    "evidence_ids": [
+      "evidence_bouc_20261207_anti"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "relation_bouc_20261207_mecenat",
+    "source_id": "actor_0001",
+    "target_id": "actor_0003",
+    "type": "related_to",
+    "summary": "Mécénat annoncé de 150 000 € pour les écoles et aides associatives au montant divergent selon les articles. La mairie conteste tout lien conditionnant le permis ; aucune contrepartie illicite établie.",
+    "certainty": "high",
+    "status": "reported",
+    "evidence_ids": [
+      "evidence_bouc_20261207_mecenat",
+      "evidence_bouc_20261207_montants"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
   }
 ]

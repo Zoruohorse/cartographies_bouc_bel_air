@@ -114,6 +114,48 @@
     "statement_kind": "first_corpus_documented_appearance_not_first_public_stance"
   },
   {
+    "id": "timeline_bouc_actor_bouc_autorite_env",
+    "actor_id": "actor_bouc_autorite_env",
+    "event_type": "first_documented_appearance",
+    "date": "2025-06-12",
+    "date_precision": "day",
+    "category": "institutions",
+    "source_ids": [
+      "source_bouc_20261108_ae_2025",
+      "source_bouc_20261207_2"
+    ],
+    "evidence_ids": [
+      "evidence_bouc_20261108_005",
+      "evidence_bouc_20261207_ae"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date de l'acte, de la prise de parole rapportée ou de la publication Prendre Parti ; première apparition datée repérée, pas nécessairement première historique.",
+    "summary": "Avis du 12 juin 2025 sur MRS6 ; les estimations d'émissions et de fuites reprises par la presse soulignent des enjeux d'évaluation. Un avis environnemental n'est pas une prise de position politique pour ou contre le projet.",
+    "statement_kind": "first_corpus_documented_appearance_not_first_public_stance"
+  },
+  {
+    "id": "timeline_bouc_actor_bouc_prefecture",
+    "actor_id": "actor_bouc_prefecture",
+    "event_type": "first_documented_appearance",
+    "date": "2025-09-10",
+    "date_precision": "day",
+    "category": "institutions",
+    "source_ids": [
+      "source_bouc_20261108_pref_2025sep",
+      "source_bouc_20261108_pref_icpe"
+    ],
+    "evidence_ids": [
+      "evidence_bouc_20261108_006",
+      "evidence_bouc_20261108_011"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date de l'acte, de la prise de parole rapportée ou de la publication Prendre Parti ; première apparition datée repérée, pas nécessairement première historique.",
+    "summary": "Ouvre l'enquête publique par arrêté du 10 septembre 2025, puis autorise l'exploitation le 12 février 2026. Autorisation administrative distincte de l'adhésion au projet ou de la mise en service.",
+    "statement_kind": "first_corpus_documented_appearance_not_first_public_stance"
+  },
+  {
     "id": "timeline_bouc_actor_0006",
     "actor_id": "actor_0006",
     "event_type": "first_documented_appearance",
@@ -133,6 +175,29 @@
     "statement_kind": "first_corpus_documented_appearance_not_first_public_stance"
   },
   {
+    "id": "timeline_bouc_actor_bouc_mathieu_pietri",
+    "actor_id": "actor_bouc_mathieu_pietri",
+    "event_type": "first_documented_appearance",
+    "date": "2025-11-17",
+    "date_precision": "day",
+    "category": "elus",
+    "source_ids": [
+      "source_bouc_20261207_2",
+      "source_bouc_20261207_3"
+    ],
+    "evidence_ids": [
+      "evidence_bouc_20261207_maire",
+      "evidence_bouc_20261207_succession",
+      "evidence_bouc_20261207_mecenat",
+      "evidence_bouc_20261207_montants"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date de l'acte, de la prise de parole rapportée ou de la publication Prendre Parti ; première apparition datée repérée, pas nécessairement première historique.",
+    "summary": "Maire de Bouc-Bel-Air depuis juillet 2025 selon France 3, réélu en mars 2026. Rend un avis favorable avec réserves, sollicite des aides pour les écoles et associations le 17 novembre 2025 ; l'entourage dément toute contrepartie au permis.",
+    "statement_kind": "first_corpus_documented_appearance_not_first_public_stance"
+  },
+  {
     "id": "timeline_bouc_actor_0008",
     "actor_id": "actor_0008",
     "event_type": "first_documented_appearance",
@@ -149,6 +214,83 @@
     "status": "confirmed",
     "date_basis": "Date explicitement publiée ou date de l'acte mentionnée dans la source, première apparition exploitable du lot (pas première position historique).",
     "summary": "Hervé Plisson intervient dans un reportage sur les contestations de data centers et la rapidité des procédures autour du site.",
+    "statement_kind": "first_corpus_documented_appearance_not_first_public_stance"
+  },
+  {
+    "id": "timeline_bouc_actor_0011",
+    "actor_id": "actor_0011",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-27",
+    "date_precision": "day",
+    "category": "elus",
+    "source_ids": [
+      "source_bouc_20261207_2",
+      "source_bouc_20261108_barles_post"
+    ],
+    "evidence_ids": [
+      "evidence_bouc_20261207_barles"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date de publication de Prendre Parti reprenant les propos attribués à Sébastien Barles ; pas première prise de parole historique.",
+    "summary": "Critique des mécénats de Digital Realty et des retombées locales ; moratoire défendu.",
+    "statement_kind": "first_corpus_documented_appearance_not_first_public_stance"
+  },
+  {
+    "id": "timeline_bouc_actor_bouc_anti",
+    "actor_id": "actor_bouc_anti",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-27",
+    "date_precision": "day",
+    "category": "associations",
+    "source_ids": [
+      "source_bouc_20261207_2"
+    ],
+    "evidence_ids": [
+      "evidence_bouc_20261207_anti"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date de l'acte, de la prise de parole rapportée ou de la publication Prendre Parti ; première apparition datée repérée, pas nécessairement première historique.",
+    "summary": "Membre du collectif Le Nuage était sous nos pieds cité sous le seul nom Anti ; critique la stratégie de mécénat et les rapports de pouvoir autour des data centers. Aucun rapprochement nominatif avec un autre acteur établi.",
+    "statement_kind": "first_corpus_documented_appearance_not_first_public_stance"
+  },
+  {
+    "id": "timeline_bouc_actor_bouc_commissaire",
+    "actor_id": "actor_bouc_commissaire",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-27",
+    "date_precision": "day",
+    "category": "institutions",
+    "source_ids": [
+      "source_bouc_20261207_2"
+    ],
+    "evidence_ids": [
+      "evidence_bouc_20261207_commissaire"
+    ],
+    "confidence": "medium",
+    "status": "confirmed",
+    "date_basis": "Date de l'acte, de la prise de parole rapportée ou de la publication Prendre Parti ; première apparition datée repérée, pas nécessairement première historique.",
+    "summary": "L'enquête rapporte une recommandation de comité citoyen de contrôle et de suivi ; l'avis favorable est rapporté par Hervé Plisson dans France 3. Texte intégral de l'avis à vérifier.",
+    "statement_kind": "first_corpus_documented_appearance_not_first_public_stance"
+  },
+  {
+    "id": "timeline_bouc_actor_bouc_mirabelle_lamoureux",
+    "actor_id": "actor_bouc_mirabelle_lamoureux",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-27",
+    "date_precision": "day",
+    "category": "elus",
+    "source_ids": [
+      "source_bouc_20261207_2"
+    ],
+    "evidence_ids": [
+      "evidence_bouc_20261207_lamoureux"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date de l'acte, de la prise de parole rapportée ou de la publication Prendre Parti ; première apparition datée repérée, pas nécessairement première historique.",
+    "summary": "Élue marseillaise chargée de l'économie numérique et de l'innovation, souligne les limites juridiques de l'action municipale et demande davantage de garanties environnementales ; aucune position propre au MRS6 établie.",
     "statement_kind": "first_corpus_documented_appearance_not_first_public_stance"
   },
   {
@@ -186,20 +328,22 @@
     "statement_kind": "excluded_from_numeric_chronology"
   },
   {
-    "id": "timeline_bouc_actor_0011",
-    "actor_id": "actor_0011",
+    "id": "timeline_bouc_actor_bouc_richard_mallie",
+    "actor_id": "actor_bouc_richard_mallie",
     "event_type": "first_documented_appearance",
     "date": null,
     "date_precision": "unknown",
     "category": "elus",
     "source_ids": [
-      "source_bouc_20261108_barles_post"
+      "source_bouc_20261207_3"
     ],
-    "evidence_ids": [],
-    "confidence": "low",
+    "evidence_ids": [
+      "evidence_bouc_20261207_succession"
+    ],
+    "confidence": "medium",
     "status": "undated",
-    "date_basis": "Sébastien Barles a publié un message personnel sur une conférence de presse MRS6, mais la date exacte de publication n'est pas démontrée par la page consultable.",
-    "summary": "Sébastien Barles a publié un message personnel sur une conférence de presse MRS6, mais la date exacte de publication n'est pas démontrée par la page consultable.",
+    "date_basis": "Date de prise de position individuelle non établie dans l'extrait.",
+    "summary": "Ancien maire de Bouc-Bel-Air, opposé au projet avant son remplacement en juillet 2025 selon France 3. Date individuelle précise de prise de position non établie.",
     "statement_kind": "excluded_from_numeric_chronology"
   }
 ]

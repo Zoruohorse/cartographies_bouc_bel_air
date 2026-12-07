@@ -237,5 +237,31 @@
     "status": "qualified_url",
     "accessed_at": "2026-11-08",
     "verification": "web_page_reviewed"
+  },
+  {
+    "id": "source_bouc_20261207_2",
+    "title": "Digital Realty sort le chéquier à Bouc-Bel-Air pour faire accepter ses data centers…",
+    "publisher": "Prendre Parti",
+    "url": "https://www.prendreparti.com/2026/11/27/digital-realty-sort-le-chequier-a-bouc-bel-air-pour-faire-accepter-ses-data-centers/",
+    "published_at": "2026-11-27",
+    "source_type": "press",
+    "status": "qualified_url",
+    "verification": "texte_fourni_excel_non_reouvert",
+    "location": "MAJ - Bouc-B- 07-12-2026.xlsx, ligne 2",
+    "accessed_at": null,
+    "provenance": "Article du 27 novembre reproduisant une enquête Reporterre et le reportage France 3 ; non indépendant de la ligne 3."
+  },
+  {
+    "id": "source_bouc_20261207_3",
+    "title": "Mise en service pour 2028, contreparties financières, controverses… Ce que l’on sait du projet de data center à Bouc-Bel-Air",
+    "publisher": "France 3 Provence-Alpes-Côte d’Azur",
+    "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/mise-en-service-pour-2028-contreparties-financieres-controverses-ce-que-l-on-sait-du-projet-de-data-center-a-bouc-bel-air-3456554.html",
+    "published_at": null,
+    "source_type": "press",
+    "status": "qualified_url",
+    "verification": "texte_fourni_excel_non_reouvert",
+    "location": "MAJ - Bouc-B- 07-12-2026.xlsx, ligne 3",
+    "accessed_at": null,
+    "provenance": "Reportage France 3, date de collecte 26 novembre 2026 ; date éditoriale exacte non confirmée."
   }
 ]

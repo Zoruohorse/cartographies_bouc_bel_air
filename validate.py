@@ -70,7 +70,7 @@ for event in timeline:
     if event["status"] == "confirmed":
         assert event["date_precision"] == "day", event["id"]
         assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", event["date"]), event["id"]
-        assert date.fromisoformat(event["date"]) <= date(2026, 11, 8), event["id"]
+        assert date.fromisoformat(event["date"]) <= date.fromisoformat(meta["last_updated"]), event["id"]
         assert event.get("evidence_ids"), event["id"]
     else:
         assert event["status"] == "undated" and event["date"] is None, event["id"]

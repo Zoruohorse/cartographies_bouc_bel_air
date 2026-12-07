@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-07",
+  "file": "MAJ - Bouc-B- 07-12-2026.xlsx",
+  "before": {
+    "entities": 12,
+    "claims": 11,
+    "evidence": 36,
+    "relations": 23,
+    "sources": 19,
+    "dated": 8,
+    "undated": 3,
+    "milestones": 16
+  },
+  "after": {
+    "entities": 19,
+    "claims": 18,
+    "evidence": 50,
+    "relations": 33,
+    "sources": 21,
+    "dated": 15,
+    "undated": 3,
+    "milestones": 20
+  },
+  "updatedActors": 9,
+  "resources": [
+    {
+      "line": 2,
+      "publisher": "Prendre Parti",
+      "title": "Digital Realty sort le chéquier à Bouc-Bel-Air pour faire accepter ses data centers…",
+      "url": "https://www.prendreparti.com/2026/11/27/digital-realty-sort-le-chequier-a-bouc-bel-air-pour-faire-accepter-ses-data-centers/",
+      "source_id": "source_bouc_20261207_2",
+      "evidence_ids": [
+        "evidence_bouc_20261207_mecenat",
+        "evidence_bouc_20261207_maire",
+        "evidence_bouc_20261207_barles",
+        "evidence_bouc_20261207_anti",
+        "evidence_bouc_20261207_lamoureux",
+        "evidence_bouc_20261207_ae",
+        "evidence_bouc_20261207_commissaire",
+        "evidence_bouc_20261207_dimensions",
+        "evidence_bouc_20261207_rte",
+        "evidence_bouc_20261207_marseille"
+      ],
+      "disposition": "Nouvelle URL, reprise Reporterre et France 3 ; traiter les informations de façon attribuée."
+    },
+    {
+      "line": 3,
+      "publisher": "France 3 Provence-Alpes-Côte d’Azur",
+      "title": "Mise en service pour 2028, contreparties financières, controverses… Ce que l’on sait du projet de data center à Bouc-Bel-Air",
+      "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/mise-en-service-pour-2028-contreparties-financieres-controverses-ce-que-l-on-sait-du-projet-de-data-center-a-bouc-bel-air-3456554.html",
+      "source_id": "source_bouc_20261207_3",
+      "evidence_ids": [
+        "evidence_bouc_20261207_montants",
+        "evidence_bouc_20261207_succession",
+        "evidence_bouc_20261207_plisson",
+        "evidence_bouc_20261207_calendrier"
+      ],
+      "disposition": "Nouvelle URL, reportage original reproduit dans la ligne 2 ; pas de double comptage."
+    }
+  ],
+  "limitations": [
+    "Montants 170 000 / 190 000 € à rapprocher des conventions ; aucun total unique retenu.",
+    "Date du permis et dates de conseil divergentes ; actes originaux à vérifier.",
+    "Aucune illégalité ni avantage fiscal effectivement obtenu établi.",
+    "Anti non assimilé à Antoine Devillet ; date exacte de prise de position de Richard Mallié non établie.",
+    "Sources historiques sans URL conservées et non qualifiées ; les preuves nouvellement ajoutées ont une URL.",
+    "Contrôles référentiels équivalents au validateur effectués en JS ; navigateur non testé."
+  ]
+}
